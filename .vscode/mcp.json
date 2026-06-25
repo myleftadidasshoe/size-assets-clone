@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "stripe": {
+      "type": "http",
+      "url": "https://mcp.stripe.com",
+      "headers": {
+        "Authorization": "Bearer ${env:STRIPE_MCP_KEY}"
+      }
+    }
+  }
+}
